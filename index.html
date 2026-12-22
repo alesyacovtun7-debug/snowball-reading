@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Snowball Reading · GURU</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="game.css">
+<body data-mode="menu">
+<canvas id="world"></canvas><canvas id="weather"></canvas>
+<header><strong>GURU</strong>
+<div id="status"><div id="level"></div><div id="score" aria-live="polite"></div></div>
+<nav>
+<button id="sound" title="Sound" aria-label="Sound" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z" fill="currentColor"/><path id="waves" d="M16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button>
+<button id="full" title="Fullscreen" aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+</nav></header>
+<main id="menu"><img src="title.webp" alt="Snowball Reading">
+<p>Read the words. Throw the snowballs.<br>Build a snowman!</p>
+<section id="choices"></section></main>
+<div id="field"></div>
+<footer><button id="back"><svg viewBox="0 0 24 24"><path d="M12 2v20M3 5h16l3 3-3 3H3zM21 14H5l-3 3 3 3h16z"/></svg>Levels</button>
+<button id="hints" aria-pressed="false">Phonics hints<i></i></button>
+<button id="restart" title="Restart" aria-label="Restart"><svg viewBox="0 0 24 24"><path d="M4 10a8.3 8.3 0 1 1 1 7M4 4v6h6"/></svg></button></footer>
+<main id="win"><h1>You built a snowman!</h1><p id="praise"></p><p id="result"></p>
+<button id="again">Play again</button> <button id="next">Next level</button></main>
+<script src="three.min.js"></script><script src="words.js"></script><script src="game.js"></script>
+</body></html>
+
